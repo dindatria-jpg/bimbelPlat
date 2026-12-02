@@ -1,0 +1,26 @@
+{
+  "id": "../landing.php",
+  "name": "E-Presensi SMK Negeri 1 Pedan",
+  "short_name": "E-Presensi",
+  "lang": "id",
+  "description": "Jadwal, panduan, dan akses presensi SMK Negeri 1 Pedan.",
+  "start_url": "../landing.php",
+  "scope": "../",
+  "display": "standalone",
+  "theme_color": "#0B0C10",
+  "background_color": "#0B0C10",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
